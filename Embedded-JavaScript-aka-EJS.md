@@ -34,6 +34,9 @@
 * `outputFunctionName` Set to a string (e.g., `'echo'` or `'print'`) for a function to print output inside scriptlet tags.
 * `async` When `true`, EJS will use an async function for rendering. (Depends on async/await support in the JS runtime.
 
+## EJS Partials
+* For reusable sections of the website that will be the same across different pages, partial EJS files can be used inside the main EJS for that page using `<%- include(PARTIAL_FILE)%>`.
+
 ### Includes
 * Relative to the template with the `include` call.
 * Uses the template of the called EJS file inside inside the EJS where the include was called.
